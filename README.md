@@ -21,6 +21,14 @@
 
 帧存仅按需检查当前页可读取的播放器、视频链接和已加载媒体条目。支持 MP4、WebM、文件型 Blob 和部分未加密 HLS 点播。部分跨域嵌入、登录受限媒体、仅限播放器内部使用的分段地址、DASH 清单、受保护内容与实时流不可用。请仅下载有权保存的内容。
 
+## YouTube 视频
+
+YouTube 播放器第一次右键通常显示站内菜单。点击 Chrome 扩展菜单中的「帧存」可查看保存指引。帧存不直接下载 YouTube 的播放流。
+
+- 需要自己上传的视频时，打开 [YouTube Studio](https://studio.youtube.com/)，点击「内容」，打开视频旁的「⋮」菜单并选择「下载」。详见[官方操作说明](https://support.google.com/youtube/answer/56100?hl=zh-Hans)。
+- 有了本地视频，可在 YouTube 页面点击帧存，选择「本地视频转 MP3」，选取获授权的文件并点击「提取 MP3」。转换在浏览器本机完成。
+- Premium 会员可以在支持的视频下方点击「下载」[离线观看](https://support.google.com/youtube/answer/11977233?hl=zh-Hans)。离线内容不能当作视频文件导入。
+
 ## 可选的 Windows 高级模式
 
 Windows x64 用户可以另行安装配套程序，使用并发下载、测速、断点续传、切片、转 2K 和支持的直播流录制。实际速度受视频来源、网络与磁盘影响。
